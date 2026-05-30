@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/aidocgen
+    username: postgres
+    password: postgres
+  redis:
+    host: localhost
+    port: 6379
+
+ai:
+  provider: groq
+  groq:
+    api-key: ${GROQ_API_KEY:}
+
+logging:
+  level:
+    root: INFO
+    com.codewithreeju: DEBUG
